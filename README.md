@@ -1,5 +1,4 @@
-🧃 CrazySaying
-🎯 Passion
-  Performance Optimization
-  Parallel Algorithms
-Languages: Java · Kotlin · C++ · C#
+- 🧠 Algorithms & Data Structures (I enjoy solving complex problems and optimizing solutions)
+- ⛏️ Minecraft Development (plugins / mods / server-side systems)
+- ⚙️ Performance Optimization (focused on improving multiplayer Minecraft server performance and scalability)
+- 🔌 Microcontrollers & Embedded Systems (interested in the interaction between hardware and software)
